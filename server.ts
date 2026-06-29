@@ -25,8 +25,8 @@ A user wants travel recommendations based on the following profile:
 - Age: ${age}
 - Gender: ${gender}
 ${mbti ? `- MBTI Personality: ${mbti}\n` : ''}- Preferred Country/Region: ${preferredRegion}
-- Preference (Crowded vs Quiet): ${crowdPreference}
-- Preference (Expensive vs Cheap accommodations/food): ${budgetPreference}
+- Preference (Atmosphere/Crowd): ${crowdPreference} (Note: 'quiet' means quiet & peaceful, 'neutral' means balanced, 'crowded' means bustling & lively, 'historical' means historical & traditional heritage, 'modern' means modern & trendy urban sights, 'nature' means outdoor scenery & healing nature, 'artistic' means artistic & cultural sentiment)
+- Preference (Spending Style): ${budgetPreference} (Note: 'cheap' means budget & street food, 'balanced' means standard balanced spending, 'expensive' means luxury & fine dining, 'flex' means saving in general but big splurge/flexing on special experiences/shopping, 'shopping' means focused heavily on shopping/boutiques/outlets, 'foodie' means high focus on culinary/famous gourmet restaurants regardless of budget)
 - Preferred Transportation: ${transportation}
 - Total Budget: $${totalBudget}
 
